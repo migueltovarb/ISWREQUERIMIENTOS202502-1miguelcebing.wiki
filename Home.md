@@ -11,3 +11,5 @@ Asimismo, se incluye un mapa de historias de usuario que resume la interacción 
 Por ultimo presento unos enlaces donde se encuentran los mapas realizados dentro de todo el documento para que sea posible visualizarlos mejor si asi gusta la persona 
 
 https://miro.com/welcomeonboard/bVlVU256YS9WUTFTOHJyZDd3MlJML3pBZWt6elc3eTRkNW0wV0tPVE56OVlPd1huTm50bDBKRHlEbUtDeDMvRzkrWXhkQzk2amttWXQ1amtDWi90Ym5vS1lDRkVGY3dYM0g4US84Yll4dFViVTRWcDdDd3ovNSt5TExKRmZuVGhNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=192351361023
+
+<img width="3049" height="512" alt="image" src="https://github.com/user-attachments/assets/09c63f74-bace-4cf3-aaf4-225c8ce5219b" />
